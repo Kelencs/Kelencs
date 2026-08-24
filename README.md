@@ -181,15 +181,15 @@ EVOLUÇÃO DO PRODUTO
 ## `04 // SYSTEM_TERMINAL`
 
 ```bash
-> booting kelen.product.system...
+> iniciando kelen.product.system...
 
-[ OK ] Product Ownership module loaded
-[ OK ] Requirements Analysis module loaded
-[ OK ] Business Analysis module loaded
-[ OK ] Functional Testing module loaded
-[ OK ] Artificial Intelligence module loaded
-[ OK ] Automation module loaded
-[ OK ] Data module loaded
+[ OK ] Módulo de Product Ownership carregado
+[ OK ] Módulo de Análise de Requisitos carregado
+[ OK ] Módulo de Análise de Negócios carregado
+[ OK ] Módulo de Testes Funcionais carregado
+[ OK ] Módulo de Inteligência Artificial carregado
+[ OK ] Módulo de Automação carregado
+[ OK ] Módulo de Dados carregado
 
 ------------------------------------------------
 
@@ -337,25 +337,25 @@ Automation Layer
 Além da implementação técnica, o projeto possui documentação relacionada a:
 
 ```text
-Product Vision
+VISÃO DO PRODUTO
       ↓
-Functional Requirements
+REQUISITOS FUNCIONAIS
       ↓
-Non-Functional Requirements
+REQUISITOS NÃO FUNCIONAIS
       ↓
-Business Rules
+REGRAS DE NEGÓCIO
       ↓
-Use Cases
+CASOS DE USO
       ↓
-User Stories
+HISTÓRIAS DE USUÁRIO
       ↓
-Product Backlog
+BACKLOG DO PRODUTO
       ↓
-Architecture
+ARQUITETURA
       ↓
-Test Plan
+PLANO DE TESTES
       ↓
-Implementation
+IMPLEMENTAÇÃO
 ```
 
 <div align="center">
@@ -403,7 +403,7 @@ Projeto desenvolvido no contexto de estudos de arquitetura.
 ## `07 // CURRENT_LEARNING`
 
 ```text
-CURRENT LEARNING PATH
+TRILHA ATUAL DE APRENDIZADO
 │
 ├── Ciência de Dados
 ├── Inteligência Artificial
@@ -480,7 +480,7 @@ INSTAGRAM
 Quando quiser adicionar seu Instagram, substitua SEU_USUARIO abaixo
 pelo endereço correto e remova estes comentários.
 
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1117)](https://www.instagram.com/SEU_USUARIO/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1117)](https://www.instagram.com/kelencs/)
 -->
 
 </div>
@@ -491,7 +491,7 @@ pelo endereço correto e remova estes comentários.
 
 ### `PRODUCT • REQUIREMENTS • AI • AUTOMATION`
 
-*Transforming business needs into digital products.*
+*Transformando necessidades de negócio em produtos digitais.*
 
 <br>
 
