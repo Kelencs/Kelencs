@@ -456,16 +456,16 @@ TRILHA ATUAL DE APRENDIZADO
 
 ---
 
-## `10 // CONNECT`
+## `10 // CONNECTE-SE`
 
 ```bash
-> connection_status
+> status_conexao
 
-LINKEDIN : AVAILABLE
-GITHUB   : AVAILABLE
-STATUS   : OPEN TO NEW CONNECTIONS
+LINKEDIN : DISPONÍVEL
+GITHUB   : DISPONÍVEL
+STATUS   : ABERTA A NOVAS CONEXÕES
 
-> let's connect_
+> vamos nos conectar_
 ```
 
 <div align="center">
