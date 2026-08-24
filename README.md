@@ -416,10 +416,11 @@ TRILHA ATUAL DE APRENDIZADO
 └── Arquitetura de Produtos SaaS
 ```
 
-### `> CERTIFICATION`
+### `> CERTIFICAÇÃO`
 
 ![PSPO I](https://img.shields.io/badge/Professional_Scrum_Product_Owner_I-PSPO_I-8B5CF6?style=for-the-badge\&labelColor=0D1117)
 
+[![Credly](https://img.shields.io/badge/VER_CREDENCIAL-PSPO_I-38BDF8?style=for-the-badge&labelColor=0D1117)](https://www.credly.com/badges/35b96fb5-3f37-46ea-8299-727beed1d430/linked_in?t=t7jcsq)
 ---
 
 ## `08 // SYSTEM_METRICS`
