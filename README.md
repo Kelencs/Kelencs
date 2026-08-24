@@ -1,16 +1,501 @@
-## Hi there 👋
+<!-- =========================================================
+     KELEN CRISTINA — GITHUB PROFILE
+     Product • Requirements • AI • Automation
+========================================================= -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:8B5CF6,100:38BDF8&height=220&section=header&text=KELEN%20CRISTINA&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Product%20Owner%20%7C%20Requirements%20%7C%20AI%20%26%20Automation&descSize=16&descAlignY=55"/>
+
+<a href="https://git.io/typing-svg">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Product+Owner+%7C+Analista+de+Requisitos;PSPO+I+%7C+Product+%26+Business+Analysis;Python+%7C+SQL+%7C+n8n+%7C+IA+%26+Automa%C3%A7%C3%A3o;Ci%C3%AAncia+de+Dados+%26+Intelig%C3%AAncia+Artificial;Building+BeautyFlow+AI;Transformando+requisitos+em+produtos+digitais"
+    alt="Typing SVG"
+  />
+</a>
+
+<br>
+
+![Product](https://img.shields.io/badge/PRODUCT-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+![Requirements](https://img.shields.io/badge/REQUIREMENTS-38BDF8?style=for-the-badge\&labelColor=0D1117)
+![AI](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+![Automation](https://img.shields.io/badge/AUTOMATION-38BDF8?style=for-the-badge\&labelColor=0D1117)
+
+</div>
+
+---
+
+## `01 // IDENTITY`
+
+```typescript
+const kelen = {
+  role: [
+    "Product Owner",
+    "Analista de Requisitos"
+  ],
+
+  certification: "PSPO I — Scrum.org",
+
+  expertise: [
+    "Requirements Analysis",
+    "Product Ownership",
+    "Business Analysis",
+    "User Stories",
+    "Acceptance Criteria",
+    "Functional Testing",
+    "Process Automation"
+  ],
+
+  tech: [
+    "Python",
+    "SQL",
+    "TypeScript",
+    "n8n",
+    "APIs",
+    "Artificial Intelligence"
+  ],
+
+  studying: "Ciência de Dados & Inteligência Artificial",
+
+  building: "BeautyFlow AI",
+
+  interests: [
+    "Product Management",
+    "Artificial Intelligence",
+    "Automation",
+    "Data",
+    "SaaS"
+  ],
+
+  mindset: "Understand. Design. Automate. Improve."
+};
+```
+
+Minha atuação conecta **negócio e tecnologia**, transformando necessidades, regras e problemas reais em requisitos claros, processos estruturados e soluções digitais.
+
+Tenho experiência com **levantamento e detalhamento de requisitos, histórias de usuário, critérios de aceite, análise funcional, investigação de incidentes, testes e acompanhamento de desenvolvimento**, enquanto amplio minha atuação em **Produto, Dados, Inteligência Artificial e Automação**.
+
+Atualmente estou construindo o **BeautyFlow AI**, projeto que reúne Product Discovery, requisitos, regras de negócio, automações, APIs, IA e desenvolvimento de uma plataforma SaaS.
+
+---
+
+## `02 // PRODUCT_&_REQUIREMENTS`
+
+<div align="center">
+
+![Product Owner](https://img.shields.io/badge/Product_Owner-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+![PSPO I](https://img.shields.io/badge/PSPO_I-38BDF8?style=for-the-badge\&labelColor=0D1117)
+![Scrum](https://img.shields.io/badge/Scrum-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+![Requirements](https://img.shields.io/badge/Requirements-38BDF8?style=for-the-badge\&labelColor=0D1117)
+
+![User Stories](https://img.shields.io/badge/User_Stories-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+![Acceptance Criteria](https://img.shields.io/badge/Acceptance_Criteria-38BDF8?style=for-the-badge\&labelColor=0D1117)
+![Business Analysis](https://img.shields.io/badge/Business_Analysis-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+![Functional Testing](https://img.shields.io/badge/Functional_Testing-38BDF8?style=for-the-badge\&labelColor=0D1117)
+
+</div>
+
+```text
+DISCOVERY
+   ↓
+BUSINESS NEED
+   ↓
+REQUIREMENTS
+   ↓
+BUSINESS RULES
+   ↓
+USER STORIES
+   ↓
+ACCEPTANCE CRITERIA
+   ↓
+DEVELOPMENT
+   ↓
+FUNCTIONAL VALIDATION
+   ↓
+PRODUCT EVOLUTION
+```
+
+---
+
+## `03 // TECH_STACK`
+
+### `> DEVELOPMENT`
+
+<div align="left">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-8B5CF6?style=for-the-badge\&logo=typescript\&logoColor=white\&labelColor=0D1117)
+![Next.js](https://img.shields.io/badge/Next.js-38BDF8?style=for-the-badge\&logo=nextdotjs\&logoColor=white\&labelColor=0D1117)
+![NestJS](https://img.shields.io/badge/NestJS-8B5CF6?style=for-the-badge\&logo=nestjs\&logoColor=white\&labelColor=0D1117)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge\&logo=tailwindcss\&logoColor=white\&labelColor=0D1117)
+
+</div>
+
+### `> DATA`
+
+<div align="left">
+
+![Python](https://img.shields.io/badge/Python-8B5CF6?style=for-the-badge\&logo=python\&logoColor=white\&labelColor=0D1117)
+![SQL](https://img.shields.io/badge/SQL-38BDF8?style=for-the-badge\&logo=postgresql\&logoColor=white\&labelColor=0D1117)
+![Oracle](https://img.shields.io/badge/Oracle-8B5CF6?style=for-the-badge\&logo=oracle\&logoColor=white\&labelColor=0D1117)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-38BDF8?style=for-the-badge\&logo=postgresql\&logoColor=white\&labelColor=0D1117)
+![Supabase](https://img.shields.io/badge/Supabase-8B5CF6?style=for-the-badge\&logo=supabase\&logoColor=white\&labelColor=0D1117)
+
+</div>
+
+### `> AI_&_AUTOMATION`
+
+<div align="left">
+
+![n8n](https://img.shields.io/badge/n8n-8B5CF6?style=for-the-badge\&logo=n8n\&logoColor=white\&labelColor=0D1117)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-38BDF8?style=for-the-badge\&logo=googlegemini\&logoColor=white\&labelColor=0D1117)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-38BDF8?style=for-the-badge\&labelColor=0D1117)
+![APIs](https://img.shields.io/badge/APIs-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+
+</div>
+
+### `> INTEGRATIONS`
+
+<div align="left">
+
+![WhatsApp](https://img.shields.io/badge/WhatsApp_Cloud_API-38BDF8?style=for-the-badge\&logo=whatsapp\&logoColor=white\&labelColor=0D1117)
+![Google Calendar](https://img.shields.io/badge/Google_Calendar-8B5CF6?style=for-the-badge\&logo=googlecalendar\&logoColor=white\&labelColor=0D1117)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-38BDF8?style=for-the-badge\&logo=googlesheets\&logoColor=white\&labelColor=0D1117)
+![Google Drive](https://img.shields.io/badge/Google_Drive-8B5CF6?style=for-the-badge\&logo=googledrive\&logoColor=white\&labelColor=0D1117)
+
+</div>
+
+### `> TOOLS`
+
+<div align="left">
+
+![Git](https://img.shields.io/badge/Git-8B5CF6?style=for-the-badge\&logo=git\&logoColor=white\&labelColor=0D1117)
+![GitHub](https://img.shields.io/badge/GitHub-38BDF8?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=0D1117)
+![DBVisualizer](https://img.shields.io/badge/DBVisualizer-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+![Postman](https://img.shields.io/badge/Postman-38BDF8?style=for-the-badge\&logo=postman\&logoColor=white\&labelColor=0D1117)
+
+</div>
+
+---
+
+## `04 // SYSTEM_TERMINAL`
+
+```bash
+> booting kelen.product.system...
+
+[ OK ] Product Ownership module loaded
+[ OK ] Requirements Analysis module loaded
+[ OK ] Business Analysis module loaded
+[ OK ] Functional Testing module loaded
+[ OK ] Artificial Intelligence module loaded
+[ OK ] Automation module loaded
+[ OK ] Data module loaded
+
+------------------------------------------------
+
+ROLE        : PRODUCT OWNER / REQUIREMENTS ANALYST
+CERT        : PSPO I
+BUILDING    : BEAUTYFLOW AI
+FOCUS       : PRODUCT + AI + AUTOMATION
+DATA        : PYTHON + SQL
+AUTOMATION  : N8N + APIs
+LEARNING    : DATA SCIENCE & ARTIFICIAL INTELLIGENCE
+
+SYSTEM      : ONLINE
+STATUS      : BUILDING & LEARNING
+
+------------------------------------------------
+
+> translating business needs into digital products... █
+```
+
+---
+
+## `05 // FEATURED_PROJECT`
+
+<div align="center">
+
+# ✦ BEAUTYFLOW AI
+
+### `AI • AUTOMATION • PRODUCT • SAAS`
+
+**Plataforma SaaS de atendimento inteligente e gestão para profissionais da beleza.**
+
+[![Repository](https://img.shields.io/badge/OPEN_REPOSITORY-BeautyFlow_AI-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=0D1117)](https://github.com/Kelencs/beautyflow-ai)
+
+![Status](https://img.shields.io/badge/STATUS-EM_DESENVOLVIMENTO-38BDF8?style=for-the-badge\&labelColor=0D1117)
+![Project](https://img.shields.io/badge/TYPE-SAAS_%2F_PORTFOLIO-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+
+</div>
+
+### `> PROBLEM`
+
+Profissionais da área da beleza precisam lidar diariamente com atendimento, agenda, clientes, confirmações, lembretes, cobranças e diversas tarefas administrativas.
+
+O **BeautyFlow AI** explora como **Inteligência Artificial e automação** podem reduzir esse trabalho operacional e centralizar processos em uma solução digital.
+
+### `> SYSTEM`
+
+```text
+CLIENTE
+   │
+   ▼
+WHATSAPP CLOUD API
+   │
+   ▼
+N8N
+   │
+   ├── GOOGLE GEMINI
+   ├── GOOGLE SHEETS
+   ├── GOOGLE CALENDAR
+   └── GOOGLE DRIVE
+```
+
+### `> CORE AUTOMATION`
+
+```text
+WhatsApp
+   ↓
+WF001 — Receber mensagem
+   ↓
+WF002 — IA Atendimento
+   ↓
+WF003 — Identificar intenção
+   │
+   ├── Agenda
+   ├── Clientes
+   ├── Financeiro
+   ├── Comunicação
+   └── Administração
+```
+
+### `> MODULES`
+
+```text
+01  Atendimento inteligente
+02  Agenda
+03  Clientes
+04  Financeiro
+05  Comunicação
+06  Automações administrativas
+07  BeautyFlow App
+```
+
+### `> AUTOMATION CORE`
+
+O núcleo de automações possui workflows organizados por domínio:
+
+| Módulo        | Workflows       |
+| ------------- | --------------- |
+| Atendimento   | `WF001 — WF003` |
+| Agenda        | `WF004 — WF007` |
+| Clientes      | `WF008 — WF009` |
+| Financeiro    | `WF010 — WF011` |
+| Comunicação   | `WF012 — WF015` |
+| Administração | `WF016 — WF018` |
+
+### `> BEAUTYFLOW APP`
+
+O projeto também está evoluindo para uma aplicação web.
+
+```text
+Frontend
+└── Next.js
+    ├── TypeScript
+    └── Tailwind CSS
+
+Backend
+└── NestJS
+    └── TypeScript
+
+Authentication / Data
+└── Supabase
+
+Automation Layer
+└── n8n
+```
+
+### `> STACK`
+
+<div align="center">
+
+![n8n](https://img.shields.io/badge/n8n-8B5CF6?style=flat-square\&logo=n8n\&logoColor=white\&labelColor=0D1117)
+![Gemini](https://img.shields.io/badge/Gemini-38BDF8?style=flat-square\&logo=googlegemini\&logoColor=white\&labelColor=0D1117)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_API-8B5CF6?style=flat-square\&logo=whatsapp\&logoColor=white\&labelColor=0D1117)
+![Sheets](https://img.shields.io/badge/Google_Sheets-38BDF8?style=flat-square\&logo=googlesheets\&logoColor=white\&labelColor=0D1117)
+![Calendar](https://img.shields.io/badge/Google_Calendar-8B5CF6?style=flat-square\&logo=googlecalendar\&logoColor=white\&labelColor=0D1117)
+
+![Next.js](https://img.shields.io/badge/Next.js-38BDF8?style=flat-square\&logo=nextdotjs\&logoColor=white\&labelColor=0D1117)
+![TypeScript](https://img.shields.io/badge/TypeScript-8B5CF6?style=flat-square\&logo=typescript\&logoColor=white\&labelColor=0D1117)
+![NestJS](https://img.shields.io/badge/NestJS-38BDF8?style=flat-square\&logo=nestjs\&logoColor=white\&labelColor=0D1117)
+![Supabase](https://img.shields.io/badge/Supabase-8B5CF6?style=flat-square\&logo=supabase\&logoColor=white\&labelColor=0D1117)
+
+</div>
+
+### `> PRODUCT DOCUMENTATION`
+
+Além da implementação técnica, o projeto possui documentação relacionada a:
+
+```text
+Product Vision
+      ↓
+Functional Requirements
+      ↓
+Non-Functional Requirements
+      ↓
+Business Rules
+      ↓
+Use Cases
+      ↓
+User Stories
+      ↓
+Product Backlog
+      ↓
+Architecture
+      ↓
+Test Plan
+      ↓
+Implementation
+```
+
+<div align="center">
+
+### `[ VIEW FEATURED PROJECT ]`
+
+[![BeautyFlow AI](https://img.shields.io/badge/GITHUB-BEAUTYFLOW_AI-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=0D1117)](https://github.com/Kelencs/beautyflow-ai)
+
+</div>
+
+---
+
+## `06 // PROJECT_ARCHIVE`
+
+> Projetos acadêmicos e de estudo que fazem parte da minha evolução técnica.
+
+### `01 // Arquitetura`
+
+**trabalho-git-aula-arquitetura**
+
+Projeto acadêmico relacionado aos estudos de arquitetura de software.
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-38BDF8?style=flat-square\&logo=github\&logoColor=white\&labelColor=0D1117)](https://github.com/Kelencs/trabalho-git-aula-arquitetura)
+
+---
+
+### `02 // API & Arquitetura`
+
+**cliente-api**
+
+Projeto desenvolvido no contexto de estudos de arquitetura.
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-8B5CF6?style=flat-square\&logo=github\&logoColor=white\&labelColor=0D1117)](https://github.com/Kelencs/cliente-api)
+
+---
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-38BDF8?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=0D1117)](https://github.com/Kelencs?tab=repositories)
+
+</div>
+
+---
+
+## `07 // CURRENT_LEARNING`
+
+```text
+CURRENT LEARNING PATH
+│
+├── Ciência de Dados
+├── Inteligência Artificial
+├── Python
+├── SQL
+├── Product Management
+├── Product Analytics
+├── Automação de Processos
+├── APIs & Integrações
+└── Arquitetura de Produtos SaaS
+```
+
+### `> CERTIFICATION`
+
+![PSPO I](https://img.shields.io/badge/Professional_Scrum_Product_Owner_I-PSPO_I-8B5CF6?style=for-the-badge\&labelColor=0D1117)
+
+---
+
+## `08 // SYSTEM_METRICS`
+
+> As estatísticas abaixo são geradas automaticamente a partir da atividade pública do GitHub e não representam, isoladamente, nível de conhecimento ou experiência profissional.
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kelencs&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=F8FAFC&icon_color=38BDF8&ring_color=8B5CF6"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kelencs&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=F8FAFC"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Kelencs&hide_border=true&background=0D1117&ring=8B5CF6&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=F8FAFC&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" />
+
+</div>
+
+---
+
+## `09 // CONTRIBUTION_MATRIX`
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kelencs&bg_color=0D1117&color=F8FAFC&line=8B5CF6&point=38BDF8&area=true&hide_border=true" />
+
+</div>
+
+> `SYSTEM NOTE:` Os cards de estatísticas utilizam serviços externos. Caso um deles fique temporariamente indisponível, isso não significa necessariamente que exista um problema no README ou no perfil.
+
+---
+
+## `10 // CONNECT`
+
+```bash
+> connection_status
+
+LINKEDIN : AVAILABLE
+GITHUB   : AVAILABLE
+STATUS   : OPEN TO NEW CONNECTIONS
+
+> let's connect_
+```
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-KELEN_CRISTINA-8B5CF6?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=0D1117)](https://www.linkedin.com/in/kelencristina/)
+
+[![GitHub](https://img.shields.io/badge/GITHUB-KELENCS-38BDF8?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=0D1117)](https://github.com/Kelencs)
 
 <!--
-**Kelencs/Kelencs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+INSTAGRAM
 
-Here are some ideas to get you started:
+Quando quiser adicionar seu Instagram, substitua SEU_USUARIO abaixo
+pelo endereço correto e remova estes comentários.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1117)](https://www.instagram.com/SEU_USUARIO/)
 -->
+
+</div>
+
+---
+
+<div align="center">
+
+### `PRODUCT • REQUIREMENTS • AI • AUTOMATION`
+
+*Transforming business needs into digital products.*
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:8B5CF6,100:38BDF8&height=120&section=footer"/>
+
+</div>
+
