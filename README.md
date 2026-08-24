@@ -6,7 +6,6 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:8B5CF6,100:38BDF8&height=220&section=header&text=KELEN%20CRISTINA&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Product%20Owner%20%7C%20Requirements%20%7C%20AI%20%26%20Automation&descSize=16&descAlignY=55"/>
 
 <a href="https://git.io/typing-svg">
   <img
