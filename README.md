@@ -1,3 +1,4 @@
+<img width="2508" height="627" alt="e08d9bc0-a4f8-4f4c-b636-69ca2fb24d0b" src="https://github.com/user-attachments/assets/83bd45fa-b8b8-47d4-8672-053e95523a54" />
 <!-- =========================================================
      KELEN CRISTINA — GITHUB PROFILE
      Product • Requirements • AI • Automation
