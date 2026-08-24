@@ -25,7 +25,7 @@
 
 ---
 
-## `01 // IDENTITY`
+## `01 // IDENTIFICAÇÃO`
 
 ```typescript
 const kelen = {
@@ -79,7 +79,7 @@ Atualmente estou construindo o **BeautyFlow AI**, projeto que reúne Product Dis
 
 ---
 
-## `02 // PRODUCT_&_REQUIREMENTS`
+## `02 // PRODUTO_E_REQUISITOS`
 
 <div align="center">
 
@@ -117,9 +117,9 @@ EVOLUÇÃO DO PRODUTO
 
 ---
 
-## `03 // TECH_STACK`
+## `03 // STACK_TECNOLÓGICA`
 
-### `> DEVELOPMENT`
+### `> DESENVOLVIMENTO`
 
 <div align="left">
 
@@ -130,7 +130,7 @@ EVOLUÇÃO DO PRODUTO
 
 </div>
 
-### `> DATA`
+### `> DADOS`
 
 <div align="left">
 
@@ -142,7 +142,7 @@ EVOLUÇÃO DO PRODUTO
 
 </div>
 
-### `> AI_&_AUTOMATION`
+### `> AI_&_AUTOMAÇÃO`
 
 <div align="left">
 
@@ -154,7 +154,7 @@ EVOLUÇÃO DO PRODUTO
 
 </div>
 
-### `> INTEGRATIONS`
+### `> INTEGRAÇÕES`
 
 <div align="left">
 
@@ -165,7 +165,7 @@ EVOLUÇÃO DO PRODUTO
 
 </div>
 
-### `> TOOLS`
+### `> FERRAMENTAS`
 
 <div align="left">
 
@@ -178,7 +178,7 @@ EVOLUÇÃO DO PRODUTO
 
 ---
 
-## `04 // SYSTEM_TERMINAL`
+## `04 // TERMINAL_DO_SISTEMA`
 
 ```bash
 > iniciando kelen.product.system...
@@ -228,13 +228,13 @@ STATUS      : BUILDING & LEARNING
 
 </div>
 
-### `> PROBLEM`
+### `> PROBLEMA`
 
 Profissionais da área da beleza precisam lidar diariamente com atendimento, agenda, clientes, confirmações, lembretes, cobranças e diversas tarefas administrativas.
 
 O **BeautyFlow AI** explora como **Inteligência Artificial e automação** podem reduzir esse trabalho operacional e centralizar processos em uma solução digital.
 
-### `> SYSTEM`
+### `> SYSTEMA`
 
 ```text
 CLIENTE
@@ -251,7 +251,7 @@ N8N
    └── GOOGLE DRIVE
 ```
 
-### `> CORE AUTOMATION`
+### `> NÚCLEO_DA_AUTOMAÇÃO`
 
 ```text
 WhatsApp
@@ -269,7 +269,7 @@ WF003 — Identificar intenção
    └── Administração
 ```
 
-### `> MODULES`
+### `> MODULOS`
 
 ```text
 01  Atendimento inteligente
@@ -281,7 +281,7 @@ WF003 — Identificar intenção
 07  BeautyFlow App
 ```
 
-### `> AUTOMATION CORE`
+### `> NÚCLEO_DA_AUTOMAÇÃO`
 
 O núcleo de automações possui workflows organizados por domínio:
 
@@ -332,7 +332,7 @@ Automation Layer
 
 </div>
 
-### `> PRODUCT DOCUMENTATION`
+### `> DOCUMENTAÇÃO DO PRODUTO`
 
 Além da implementação técnica, o projeto possui documentação relacionada a:
 
@@ -360,7 +360,7 @@ IMPLEMENTAÇÃO
 
 <div align="center">
 
-### `[ VIEW FEATURED PROJECT ]`
+### `[ VER PROJETO COMPLETO ]`
 
 [![BeautyFlow AI](https://img.shields.io/badge/GITHUB-BEAUTYFLOW_AI-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=0D1117)](https://github.com/Kelencs/beautyflow-ai)
 
@@ -400,7 +400,7 @@ Projeto desenvolvido no contexto de estudos de arquitetura.
 
 ---
 
-## `07 // CURRENT_LEARNING`
+## `07 // APRENDIZADO_ATUAL`
 
 ```text
 TRILHA ATUAL DE APRENDIZADO
@@ -423,7 +423,7 @@ TRILHA ATUAL DE APRENDIZADO
 [![Credly](https://img.shields.io/badge/VER_CREDENCIAL-PSPO_I-38BDF8?style=for-the-badge&labelColor=0D1117)](https://www.credly.com/badges/35b96fb5-3f37-46ea-8299-727beed1d430/linked_in?t=t7jcsq)
 ---
 
-## `08 // SYSTEM_METRICS`
+## `08 // SISTEMA DE METRICAS`
 
 > As estatísticas abaixo são geradas automaticamente a partir da atividade pública do GitHub e não representam, isoladamente, nível de conhecimento ou experiência profissional.
 
