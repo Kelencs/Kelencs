@@ -206,7 +206,7 @@ STATUS      : BUILDING & LEARNING
 
 ------------------------------------------------
 
-> translating business needs into digital products... █
+> Transformando necessidades de negócio em produtos digitais... █
 ```
 
 ---
