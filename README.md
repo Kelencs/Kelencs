@@ -1,4 +1,4 @@
-<img width="2508" height="627" alt="Kelen Cristina | Product Owner | Analista de Requisitos | IA e Automação" src="https://github.com/user-attachments/assets/83bd45fa-b8b8-47d4-8672-053e95523a54" />
+<img width="2508" height="627" alt="Kelen Cristina | Product Owner | Analista de Requisitos | IA e Automação | Analista de Implementação" src="https://github.com/user-attachments/assets/83bd45fa-b8b8-47d4-8672-053e95523a54" />
 
 <!-- =========================================================
      KELEN CRISTINA — PERFIL GITHUB
