@@ -7,7 +7,7 @@ assets/banner-github.png
 
 <div align="center">
 
-<img src="<img width="2048" height="768" alt="5b142298-42f1-4c67-bff8-18840342fbf5" src="https://github.com/user-attachments/assets/b8af4c6b-1d44-46f8-9a34-923f82251c7f" />
+<img width="2048" height="768" alt="5b142298-42f1-4c67-bff8-18840342fbf5" src="https://github.com/user-attachments/assets/b8af4c6b-1d44-46f8-9a34-923f82251c7f" />
 " alt="Kelen Cristina | Dados, BI, Engenharia de Dados, Análise de Requisitos, IA e Automação" width="100%" />
 
 <br/>
