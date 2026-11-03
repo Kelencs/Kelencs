@@ -14,157 +14,53 @@ assets/banner-github.png
 
 # Olá! Eu sou a Kelen Cristina 👋
 
-### Análise de Requisitos • Dados & BI • Engenharia de Dados • IA & Automação
+### Product Owner · Produtos Digitais · IA & Automação
 
-Transformando necessidades de negócio em soluções digitais e desenvolvendo projetos orientados por dados.
+Cerca de **5 anos em análise de requisitos e evolução de produtos digitais** (fintech, mercado financeiro, imobiliário e setor público), certificada **PSPO I**. Hoje construo um produto próprio com IA e automação e estudo **Ciência de Dados e IA** para unir produto e dados.
 
-<a href="https://github.com/Kelencs">
-  <img src="https://img.shields.io/badge/GitHub-Kelencs-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-<img src="https://img.shields.io/badge/SQL-Estudos%20e%20pr%C3%A1tica-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/Python-Em%20desenvolvimento-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Power%20BI-Aprendizado-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelencristina/)
 
 ---
 
-## 👩‍💻 Sobre mim
+## 🚀 Projeto em destaque
 
-Sou profissional de tecnologia com aproximadamente **5 anos de experiência em Análise de Requisitos**, atuando na conexão entre áreas de negócio, Product Owners e equipes de desenvolvimento.
+### 🤖 [BeautyFlow AI](https://github.com/Kelencs/beautyflow-ai)
 
-Minha experiência envolve compreender necessidades dos usuários, detalhar requisitos, elaborar histórias de usuário e critérios de aceite, acompanhar o desenvolvimento de funcionalidades e apoiar testes de homologação e resolução de incidentes.
+Plataforma em desenvolvimento ativo para automatizar atendimento e agenda de profissionais da beleza: **WhatsApp + n8n + Gemini** para o atendimento, e um **aplicativo web** (Next.js, NestJS, Supabase) para gestão.
 
-Atualmente, estou ampliando minha atuação em tecnologia por meio dos estudos em **Ciência de Dados e Inteligência Artificial**, com foco em análise de dados, Business Intelligence, Engenharia de Dados e automação de processos.
+- **Documentação de produto completa:** visão, 5 personas, requisitos funcionais e não funcionais, regras de negócio, 16 casos de uso, 16 histórias de usuário com critérios de aceite, backlog com MVP e roadmap, modelo de dados e plano de teste.
+- **Arquitetura em camadas** com isolamento por empresa (multi-tenant) e gateways separados para leitura e escrita.
+- **525 testes automatizados** e ambiente de homologação separado.
+- **Estágio:** leitura da agenda e cancelamento de agendamentos homologados. Ainda não está em produção.
 
-Quero unir minha experiência em negócio e desenvolvimento de sistemas à capacidade de transformar dados em informações úteis para a tomada de decisão.
-
-- 🔎 **Experiência:** Análise de Requisitos e evolução de produtos digitais.
-- 📊 **Foco de desenvolvimento:** SQL, Python, Power BI e análise de dados.
-- 🏗️ **Direcionamento de carreira:** Engenharia de Dados e soluções analíticas.
-- 🤖 **Interesses:** Inteligência Artificial, automação com n8n e aplicações práticas de IA.
-- 📚 **Aprendizado contínuo:** projetos práticos, documentação e construção de portfólio.
+👉 [Ver o repositório e a documentação](https://github.com/Kelencs/beautyflow-ai)
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 💡 O que eu faço bem
 
-### Dados e Business Intelligence
+- Levantamento e detalhamento de requisitos, regras de negócio, histórias de usuário e critérios de aceite
+- Ponte entre negócio, Product Owners e desenvolvimento, com validação e homologação das entregas
+- Diagnóstico de incidentes com consultas a banco e análise de logs
+- Rituais ágeis (Planning, Refinamento, Review, Retrospective) com Jira, Azure DevOps e Confluence
 
-<div align="left">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-</div>
+## 📚 Em desenvolvimento
 
-### Engenharia de Dados e plataforma analítica
+Estou ampliando a base em dados e automação. O que está nesta lista é **estudo e prática**, não experiência profissional:
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</div>
+- **SQL** (nível intermediário) e **Python com pandas** para análise de dados
+- **Power BI:** Power Query, DAX e dashboards
+- **n8n e IA generativa** aplicados a processos
+- **Databricks e Apache Spark** (iniciando)
+- Graduação em **Ciência de Dados e Inteligência Artificial** (2026–2027, em andamento)
 
-### IA, automação e requisitos
+## 🔜 Próximo projeto
 
-<div align="left">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-7B61FF?style=for-the-badge" alt="IA Generativa"/>
-  <img src="https://img.shields.io/badge/An%C3%A1lise%20de%20Requisitos-253858?style=for-the-badge" alt="Análise de Requisitos"/>
-  <img src="https://img.shields.io/badge/User%20Stories-0052CC?style=for-the-badge" alt="User Stories"/>
-</div>
-
-<sub>As tecnologias de Dados e Engenharia de Dados estão em desenvolvimento por meio de estudos e projetos práticos. A lista representa meu direcionamento de aprendizado, não necessariamente experiência profissional em todas as ferramentas.</sub>
+**Job Market Analytics:** análise de vagas do mercado brasileiro com Python, SQL e Power BI. Será publicado aqui quando houver código e dashboard disponíveis. [PREENCHER: remova esta seção se preferir só divulgar o que já está pronto.]
 
 ---
 
-## 🚀 Projetos em destaque
-
-### 🤖 BeautyFlow AI
-
-Projeto voltado à aplicação de Inteligência Artificial e automação em um fluxo digital.
-
-**O que o projeto busca demonstrar:**
-- Organização de processos e fluxos de trabalho.
-- Integração entre componentes de uma aplicação.
-- Aplicação de IA em funcionalidades digitais.
-- Validação de comportamento e testes.
-
-🔗 [Acessar meus repositórios](https://github.com/Kelencs?tab=repositories)
-
-### 🧠 IA aplicada à Análise de Requisitos e Automação com n8n
-
-Projeto de estudo sobre o uso de IA como apoio ao trabalho de análise de requisitos e automação de processos.
-
-**Principais temas:**
-- Engenharia de prompts e uso de fontes de referência.
-- Apoio à elaboração e revisão de requisitos.
-- Fluxos automatizados com validação humana.
-- Documentação, evidências e cenários de teste.
-
-🔗 [Explorar meus repositórios](https://github.com/Kelencs?tab=repositories)
-
-### 📊 Job Market Analytics — projeto de portfólio
-
-Projeto planejado para estudar o ciclo de dados usando informações sobre o mercado de trabalho brasileiro.
-
-**Objetivos de desenvolvimento:**
-- Coletar dados de vagas por meio de fontes e APIs disponíveis.
-- Tratar e analisar dados com Python e Pandas.
-- Consultar e organizar informações com SQL.
-- Criar indicadores e dashboards no Power BI.
-- Explorar automações com n8n.
-- Investigar requisitos, competências e salários quando os dados da fonte permitirem.
-
-*Este projeto está no planejamento do portfólio; as etapas serão apresentadas como concluídas conforme forem implementadas.*
-
----
-
-## 💡 Minha experiência em tecnologia
-
-Minha experiência em Análise de Requisitos contribui para minha atuação em projetos de tecnologia por meio de competências como:
-
-- **Levantamento e detalhamento de requisitos**
-- **Histórias de usuário e critérios de aceite**
-- **Comunicação entre negócio e desenvolvimento**
-- **Acompanhamento de entregas e evolução de sistemas**
-- **Testes de homologação e validação funcional**
-- **Análise de incidentes e entendimento de regras de negócio**
-- **Documentação e organização de informações**
-
-Essas competências também são importantes em projetos de dados, nos quais compreender o problema de negócio, validar informações e traduzir necessidades em soluções são etapas fundamentais.
-
----
-
-## 📚 Estudos e evolução
-
-Atualmente, estou direcionando meus estudos para desenvolver uma base prática em:
-
-- SQL para consultas, análise e transformação de dados.
-- Python e Pandas para manipulação e análise.
-- Power BI para modelagem, DAX e visualização de dados.
-- Databricks e Apache Spark para processamento de dados.
-- Engenharia de Dados: pipelines, ETL/ELT e arquitetura analítica.
-- n8n e IA para integração e automação de processos.
-- Git e GitHub para versionamento e apresentação de projetos.
-
-Meu objetivo é consolidar esse conhecimento por meio de projetos documentados, com código, explicações, decisões técnicas e resultados reproduzíveis.
-
----
-
-## 📈 GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Kelencs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kelencs&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
-
-</div>
-
----
+*Aprendendo, construindo e documentando um projeto de cada vez.* 💜
 
 ## 🤝 Vamos nos conectar?
 
@@ -184,7 +80,7 @@ Estou aberta a oportunidades e conexões nas áreas de tecnologia, análise de n
 
 **Obrigada por visitar meu perfil!** 💜
 
-*Aprendendo, construindo e evoluindo um projeto de cada vez.*
+
 
 </div>
 
