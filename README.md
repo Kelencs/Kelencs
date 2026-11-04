@@ -54,9 +54,7 @@ Estou ampliando a base em dados e automação. O que está nesta lista é **estu
 - **Databricks e Apache Spark** (iniciando)
 - Graduação em **Ciência de Dados e Inteligência Artificial** (2026–2027, em andamento)
 
-## 🔜 Próximo projeto
 
-**Job Market Analytics:** análise de vagas do mercado brasileiro com Python, SQL e Power BI. Será publicado aqui quando houver código e dashboard disponíveis. [PREENCHER: remova esta seção se preferir só divulgar o que já está pronto.]
 
 ---
 
