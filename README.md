@@ -52,7 +52,7 @@ Estou ampliando a base em dados e automação. O que está nesta lista é **estu
 - **Power BI:** Power Query, DAX e dashboards
 - **n8n e IA generativa** aplicados a processos
 - **Databricks e Apache Spark** (iniciando)
-- Graduação em **Ciência de Dados e Inteligência Artificial** (2026–2027, em andamento)
+- Graduação em **Ciência de Dados e Inteligência Artificial** (2026–2028, em andamento)
 
 
 
